@@ -1,0 +1,45 @@
+.main {
+    height: 100vh;
+    display: flex;
+}
+
+.contentPart {
+
+    @media (min-width: 800px) {
+        mask:
+            radial-gradient(120.75px at 162px 50%, #000 99%, #0000 101%) 0 calc(50% - 108px)/100% 216px,
+            radial-gradient(120.75px at -108px 50%, #0000 99%, #000 101%) 54px 50%/100% 216px repeat-y;
+        width: 70vw;
+    }
+
+
+    @media (max-width: 800px) {
+        width: 100vw;
+    }
+
+    height: 100vh;
+}
+
+.leftPart {
+
+    @media (max-width: 800px) {
+        display: none;
+        width: 0;
+
+    }
+
+    @media (min-width: 800px) {
+        width: 30vw;
+        height: 100vh;
+
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+    }
+
+}
+
+.image {
+    transform: translateX(60%);
+    z-index: 10;
+}

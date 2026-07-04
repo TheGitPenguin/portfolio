@@ -1,0 +1,180 @@
+.main {
+  height: 100vh;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+
+  @media (prefers-color-scheme: dark) {
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+
+.projectsContainer {
+  margin: 0;
+
+  @media (min-width: 1700px) {
+    margin-left: 450px;
+    margin-right: 180px;
+  }
+
+  @media (max-width: 1700px) and (min-width: 1400px) {
+    margin-left: 450px;
+    margin-right: 100px;
+  }
+
+  @media (max-width: 1400px) and (min-width: 800px) {
+    margin-left: 400px;
+    margin-right: 80px;
+  }
+
+  @media (max-width: 800px) {
+    margin-left: 60px;
+    margin-right: 60px;
+    padding-top: 100px; // Add padding to avoid header on mobile
+    padding-bottom: 40px;
+  }
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  justify-content: center;
+  height: 100%;
+}
+
+.title {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: var(--foreground);
+  letter-spacing: -0.5px;
+
+  @media (max-width: 1100px) {
+    font-size: 28px;
+  }
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 65vh;
+  overflow-y: auto;
+  padding-right: 8px;
+  
+  // Custom scrollbar
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.15);
+    border-radius: 10px;
+    &:hover {
+      background: rgba(0, 0, 0, 0.25);
+    }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    &::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.05);
+    }
+    &::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.15);
+      &:hover {
+        background: rgba(255, 255, 255, 0.25);
+      }
+    }
+  }
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+
+  @media (prefers-color-scheme: dark) {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  &:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.65);
+    border-color: rgba(255, 255, 255, 0.5);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.04);
+
+    @media (prefers-color-scheme: dark) {
+      background: rgba(255, 255, 255, 0.14);
+      border-color: rgba(255, 255, 255, 0.18);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+    }
+
+    .cardTitle {
+      color: #5F4E88;
+      @media (prefers-color-scheme: dark) {
+        color: #D6C7FF;
+      }
+    }
+
+    .arrow {
+      transform: translateX(4px);
+    }
+  }
+}
+
+.cardHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardTitle {
+  font-size: 20px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+  color: var(--foreground);
+}
+
+.arrow {
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--foreground);
+  opacity: 0.8;
+}
+
+.techList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.techTag {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 10px;
+  background: rgba(0, 0, 0, 0.06);
+  border-radius: 100px;
+  color: var(--foreground);
+  opacity: 0.9;
+  letter-spacing: 0.2px;
+
+  @media (prefers-color-scheme: dark) {
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
