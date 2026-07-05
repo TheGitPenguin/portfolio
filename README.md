@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Portfolio Personnel
 
-## Getting Started
+Ce projet est un portfolio personnel moderne et rapide, développé avec **Next.js** (Pages Router), **React**, et **TypeScript**. Il utilise **Sass** pour le style et **Biome** pour le linting et le formatage du code.
 
-First, run the development server:
+## 🚀 Démarrage Rapide
+
+### Prérequis
+
+Assurez-vous d'avoir [Node.js](https://nodejs.org/) (v18+) ou [Bun](https://bun.sh/) installé sur votre machine.
+
+### Installation
+
+Installez les dépendances du projet :
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Avec npm
+npm install
+
+# Avec bun
+bun install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Développement
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Lancez le serveur de développement local :
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Avec npm
+npm run dev
 
-## Learn More
+# Avec bun
+bun run dev
+```
 
-To learn more about Next.js, take a look at the following resources:
+Ouvrez ensuite [http://localhost:3000](http://localhost:3000) dans votre navigateur pour voir le résultat.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Production
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Pour compiler le projet pour la production :
 
-## Deploy on Vercel
+```bash
+# Avec npm
+npm run build
+npm run start
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+# Avec bun
+bun run build
+bun run start
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 🛠️ Qualité du Code
+
+Le projet utilise **Biome** pour maintenir un code propre et bien formaté.
+
+- **Vérifier les erreurs (Linting) :**
+  ```bash
+  npm run lint # ou bun run lint
+  ```
+- **Formater automatiquement le code :**
+  ```bash
+  npm run format # ou bun run format
+  ```
+
+---
+
+## 📁 Structure du Projet
+
+```text
+src/
+├── components/       # Composants globaux réutilisables (Header, Footer, etc.)
+├── pages/            # Pages de l'application (Router Next.js)
+│   ├── index/        # Sections spécifiques de la page d'accueil (Summary, Projects)
+│   ├── legal/        # Mentions légales
+│   └── privacy/      # Politique de confidentialité
+└── styles/           # Fichiers de styles globaux et modules Sass
+```

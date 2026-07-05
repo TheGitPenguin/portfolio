@@ -6,6 +6,7 @@ const nextConfig: NextConfig = {
   sassOptions: {
     implementation: "sass-embedded",
   },
+  output: "standalone",
 };
 
 export default nextConfig;
