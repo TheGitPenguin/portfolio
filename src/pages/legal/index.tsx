@@ -26,27 +26,28 @@ export default function LegalPage() {
             <strong>Florian</strong>, en sa qualité de créateur indépendant.
           </p>
           <p className={styles.text}>
-            <strong>Email de contact :</strong> contact@example.com
+            <strong>Email de contact :</strong> floow7700@gmail.com
           </p>
         </section>
 
         <section className={styles.section}>
           <h2 className={styles.subtitle}>2. Hébergeur</h2>
           <p className={styles.text}>
-            Le site est hébergé par la société <strong>Vercel Inc.</strong>
+            Le site est hébergé sur un serveur VPS de la société{" "}
+            <strong>Hostinger International Ltd.</strong>
           </p>
           <p className={styles.text}>
-            <strong>Adresse :</strong> Vercel Inc., 650 2nd St, San Francisco,
-            CA 94107, USA.
+            <strong>Adresse :</strong> 61 Lordou Vironos Street, Lumiel
+            Building, 4th Floor, 6023 Larnaca, Chypre.
           </p>
           <p className={styles.text}>
             <strong>Site internet :</strong>{" "}
             <a
-              href="https://vercel.com"
+              href="https://www.hostinger.fr"
               target="_blank"
               rel="noopener noreferrer"
             >
-              https://vercel.com
+              https://www.hostinger.fr
             </a>
           </p>
         </section>
@@ -78,6 +79,18 @@ export default function LegalPage() {
             Pour plus d'informations sur la manière dont nous traitons vos
             données personnelles, veuillez consulter notre page dédiée à la{" "}
             <Link href="/privacy">Confidentialité</Link>.
+          </p>
+        </section>
+
+        <section className={styles.section}>
+          <h2 className={styles.subtitle}>
+            5. Utilisation de l'intelligence artificielle
+          </h2>
+          <p className={styles.text}>
+            Pour l'aide au développement du code, l'assistance à la conception
+            graphique ou la reformulation de certains textes de ce site, des
+            outils d'intelligence artificielle générative ont été légèrement
+            utilisés.
           </p>
         </section>
       </main>

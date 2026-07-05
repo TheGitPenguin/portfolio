@@ -19,9 +19,6 @@ export default function Footer() {
           <Link href="/legal" className={styles.link}>
             Mentions Légales
           </Link>
-          <Link href="/privacy" className={styles.link}>
-            Confidentialité
-          </Link>
           <a href="mailto:contact@example.com" className={styles.link}>
             Contact
           </a>
