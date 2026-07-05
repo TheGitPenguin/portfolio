@@ -11,6 +11,7 @@ type splitScreenProps = {
   elements?: JSX.Element;
   color?: ColorInstance;
   darkColor?: ColorInstance;
+  imagePosition?: "left" | "right";
 };
 
 export default function SplitScreen({
@@ -19,6 +20,7 @@ export default function SplitScreen({
   iconAlt,
   color,
   darkColor,
+  imagePosition = "left",
 }: splitScreenProps) {
   const [isDark, setIsDark] = useState(false);
 
@@ -54,7 +56,9 @@ export default function SplitScreen({
     : color?.hex() || "#ffffff";
 
   return (
-    <main className={splitScreen.main}>
+    <main
+      className={`${splitScreen.main} ${imagePosition === "right" ? splitScreen.reversed : ""}`}
+    >
       <div className={splitScreen.leftPart}>
         <Activity mode={iconAlt && iconAlt ? "visible" : "hidden"}>
           <Image

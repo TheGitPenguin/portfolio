@@ -1,0 +1,71 @@
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 80px 24px 80px 24px; // Reduced top padding since header is removed
+  font-family: system-ui, -apple-system, sans-serif;
+  color: var(--foreground);
+  min-height: 80vh;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 32px;
+  color: inherit;
+  opacity: 0.7;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  cursor: pointer;
+  text-decoration: none;
+
+  &:hover {
+    opacity: 1;
+    transform: translateX(-4px);
+    color: #2b7074;
+
+    @media (prefers-color-scheme: dark) {
+      color: #7FE2E9;
+    }
+  }
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  letter-spacing: -0.5px;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  margin-top: 24px;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin-bottom: 12px;
+}
+
+.list {
+  padding-left: 20px;
+  margin-bottom: 16px;
+}
+
+.listItem {
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.85;
+  margin-bottom: 8px;
+}

@@ -1,0 +1,117 @@
+.footer {
+  background: var(--background);
+  color: var(--foreground);
+  padding: 40px 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  font-family: inherit;
+
+  @media (max-width: 800px) {
+    padding: 32px 24px;
+  }
+}
+
+.topSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.links {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+
+  @media (max-width: 600px) {
+    gap: 16px;
+  }
+}
+
+.link {
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.8;
+  transition: opacity 0.2s ease, color 0.2s ease;
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+
+  &:hover {
+    opacity: 1;
+    color: #2b7074;
+
+    @media (prefers-color-scheme: dark) {
+      color: #7FE2E9;
+    }
+  }
+}
+
+.bottomSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  padding-top: 20px;
+  font-size: 13px;
+  opacity: 0.6;
+
+  @media (prefers-color-scheme: dark) {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}
+
+.socials {
+  display: flex;
+  gap: 16px;
+}
+
+.socialIcon {
+  width: 20px;
+  height: 20px;
+  background-color: var(--foreground);
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+  transition: transform 0.2s ease, background-color 0.2s ease, opacity 0.2s ease;
+  opacity: 0.8;
+  display: inline-block;
+
+  &:hover {
+    transform: translateY(-2px);
+    opacity: 1;
+    background-color: #2b7074;
+
+    @media (prefers-color-scheme: dark) {
+      background-color: #7FE2E9;
+    }
+  }
+}
+
+.github {
+  -webkit-mask-image: url('/github.svg');
+  mask-image: url('/github.svg');
+}
+
+.linkedin {
+  -webkit-mask-image: url('/linkedin.svg');
+  mask-image: url('/linkedin.svg');
+}
+
+.mail {
+  -webkit-mask-image: url('/mail.svg');
+  mask-image: url('/mail.svg');
+}

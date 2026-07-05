@@ -1,8 +1,9 @@
+import Footer from "@/components/footer/Footer";
 import Header from "@/components/header/Header";
-import Projects from "@/pages/main/parts/projects/Projects";
-import Summary from "@/pages/main/parts/summary/Summary";
+import Projects from "@/pages/index/parts/projects/Projects";
+import Summary from "@/pages/index/parts/summary/Summary";
 
-export default function Home() {
+export default function Index() {
   return (
     <>
       <Header />
@@ -12,6 +13,7 @@ export default function Home() {
       <section id="projects">
         <Projects />
       </section>
+      <Footer />
     </>
   );
 }

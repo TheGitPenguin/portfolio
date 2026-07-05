@@ -16,21 +16,21 @@ const projectsList: Project[] = [
     description:
       "Un portfolio moderne, minimaliste et entièrement responsive conçu pour présenter mes projets.",
     tech: ["Next.js", "React", "Sass", "TypeScript"],
-    link: "https://github.com/florian/portfolio",
+    link: "https://github.com/TheGitPenguin/portfolio",
   },
   {
-    title: "TaskFlow",
+    title: "Discord Activity",
     description:
-      "Application web de gestion de tâches avec tableaux Kanban collaboratifs et notifications en temps réel.",
-    tech: ["NestJS", "React", "PostgreSQL", "Socket.io"],
-    link: "#",
+      "Conception d'un service système sous Linux (Systemd) permettant d'automatiser et de gérer des activités personnalisées (Rich Presence) sur Discord.",
+    tech: ["TypeScript", "Express"],
+    link: "https://github.com/TheGitPenguin/custom-activity-discord",
   },
   {
-    title: "EcoShop",
+    title: "Masana",
     description:
-      "Plateforme e-commerce éco-responsable avec tunnel d'achat complet et intégration de Stripe.",
-    tech: ["Next.js", "Tailwind CSS", "Stripe", "Prisma"],
-    link: "#",
+      "Masana est une entreprise spécialisée dans la conception de solutions numériques visant à faciliter l’aide et les soins à domicile. Durant ce stage, j’ai participé au développement d'un nouveau module dédié à la gestion documentaire. Cette fonctionnalité permet le partage sécurisé de fichiers et de documents entre les professionnels de santé et les bénéficiaires.",
+    tech: ["Scala", "Docker", "mise", "TypeScript", "React", "Vite"],
+    link: "https://www.masana.care/",
   },
 ];
 
@@ -79,6 +79,7 @@ export default function Projects() {
         elements={<ProjectList />}
         iconSrc={"/projects-icon.svg"}
         iconAlt="Projects icon"
+        imagePosition="right"
       />
     </main>
   );

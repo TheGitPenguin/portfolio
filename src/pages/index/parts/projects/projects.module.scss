@@ -1,42 +1,18 @@
 .main {
-  height: 100vh;
-  border-top: 1px solid rgba(0, 0, 0, 0.08);
-
-  @media (prefers-color-scheme: dark) {
-    border-top: 1px solid rgba(255, 255, 255, 0.08);
-  }
+  min-height: 100vh;
 }
 
 .projectsContainer {
-  margin: 0;
-
-  @media (min-width: 1700px) {
-    margin-left: 450px;
-    margin-right: 180px;
-  }
-
-  @media (max-width: 1700px) and (min-width: 1400px) {
-    margin-left: 450px;
-    margin-right: 100px;
-  }
-
-  @media (max-width: 1400px) and (min-width: 800px) {
-    margin-left: 400px;
-    margin-right: 80px;
-  }
-
-  @media (max-width: 800px) {
-    margin-left: 60px;
-    margin-right: 60px;
-    padding-top: 100px; // Add padding to avoid header on mobile
-    padding-bottom: 40px;
-  }
-
   display: flex;
   flex-direction: column;
   gap: 24px;
-  justify-content: center;
-  height: 100%;
+
+  height: fit-content;
+
+  @media (max-width: 800px) {
+    padding-top: 100px; // Add padding to avoid header on mobile
+    padding-bottom: 40px;
+  }
 }
 
 .title {
@@ -55,37 +31,6 @@
   display: flex;
   flex-direction: column;
   gap: 16px;
-  max-height: 65vh;
-  overflow-y: auto;
-  padding-right: 8px;
-  
-  // Custom scrollbar
-  &::-webkit-scrollbar {
-    width: 6px;
-  }
-  &::-webkit-scrollbar-track {
-    background: rgba(0, 0, 0, 0.05);
-    border-radius: 10px;
-  }
-  &::-webkit-scrollbar-thumb {
-    background: rgba(0, 0, 0, 0.15);
-    border-radius: 10px;
-    &:hover {
-      background: rgba(0, 0, 0, 0.25);
-    }
-  }
-
-  @media (prefers-color-scheme: dark) {
-    &::-webkit-scrollbar-track {
-      background: rgba(255, 255, 255, 0.05);
-    }
-    &::-webkit-scrollbar-thumb {
-      background: rgba(255, 255, 255, 0.15);
-      &:hover {
-        background: rgba(255, 255, 255, 0.25);
-      }
-    }
-  }
 }
 
 .card {
@@ -122,6 +67,7 @@
 
     .cardTitle {
       color: #5F4E88;
+
       @media (prefers-color-scheme: dark) {
         color: #D6C7FF;
       }

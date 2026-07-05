@@ -40,9 +40,9 @@ export default function Header() {
     e: React.MouseEvent<HTMLAnchorElement>,
     id: string,
   ) => {
-    e.preventDefault();
     const element = document.getElementById(id);
     if (element) {
+      e.preventDefault();
       element.scrollIntoView({ behavior: "smooth" });
     }
   };
@@ -54,7 +54,7 @@ export default function Header() {
           <li className={styles.navItem}>
             {/* biome-ignore lint/a11y/useValidAnchor: navigation anchor with custom smooth scroll behavior */}
             <a
-              href="#summary"
+              href="/#summary"
               onClick={(e) => scrollToSection(e, "summary")}
               className={`${styles.navLink} ${activeSection === "summary" ? styles.active : ""}`}
             >
@@ -64,7 +64,7 @@ export default function Header() {
           <li className={styles.navItem}>
             {/* biome-ignore lint/a11y/useValidAnchor: navigation anchor with custom smooth scroll behavior */}
             <a
-              href="#projects"
+              href="/#projects"
               onClick={(e) => scrollToSection(e, "projects")}
               className={`${styles.navLink} ${activeSection === "projects" ? styles.active : ""}`}
             >

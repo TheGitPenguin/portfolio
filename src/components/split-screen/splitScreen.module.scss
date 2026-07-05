@@ -1,31 +1,13 @@
 .main {
-    height: 100vh;
+    min-height: 100vh;
     display: flex;
-}
-
-.contentPart {
-
-    @media (min-width: 800px) {
-        mask:
-            radial-gradient(120.75px at 162px 50%, #000 99%, #0000 101%) 0 calc(50% - 108px)/100% 216px,
-            radial-gradient(120.75px at -108px 50%, #0000 99%, #000 101%) 54px 50%/100% 216px repeat-y;
-        width: 70vw;
-    }
-
-
-    @media (max-width: 800px) {
-        width: 100vw;
-    }
-
-    height: 100vh;
+    position: relative;
 }
 
 .leftPart {
-
     @media (max-width: 800px) {
         display: none;
         width: 0;
-
     }
 
     @media (min-width: 800px) {
@@ -35,11 +17,91 @@
         display: flex;
         justify-content: flex-end;
         align-items: center;
+        position: sticky;
+        top: 0;
+        z-index: 20;
+    }
+}
+
+.contentPart {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    @media (max-width: 800px) {
+        width: 100vw;
+        padding: 32px;
     }
 
+    @media (min-width: 800px) {
+        width: 70vw;
+        mask: radial-gradient(120.75px at 162px 50%, #000 99%, #0000 101%) 0 calc(50% - 108px) / 100% 216px,
+            radial-gradient(120.75px at -108px 50%, #0000 99%, #000 101%) 54px 50% / 100% 216px repeat-y;
+    }
+
+    // Default padding when image is on the left
+    @media (min-width: 1700px) {
+        padding-left: 450px;
+        padding-right: 180px;
+    }
+
+    @media (max-width: 1700px) and (min-width: 1400px) {
+        padding-left: 450px;
+        padding-right: 100px;
+    }
+
+    @media (max-width: 1400px) and (min-width: 800px) {
+        padding-left: 400px;
+        padding-right: 80px;
+    }
 }
 
 .image {
     transform: translateX(60%);
     z-index: 10;
+}
+
+// Reversed styling (image on the right)
+.reversed {
+    flex-direction: row-reverse;
+
+    .leftPart {
+        @media (min-width: 800px) {
+            justify-content: flex-start;
+        }
+    }
+
+    .image {
+        @media (min-width: 800px) {
+            transform: translateX(-60%);
+        }
+
+        z-index: 10;
+    }
+
+    .contentPart {
+        @media (min-width: 800px) {
+            mask: radial-gradient(120.75px at calc(100% - 162px) 50%,
+                    #000 99%,
+                    #0000 101%) 100% calc(50% - 108px) / 100% 216px,
+                radial-gradient(120.75px at calc(100% + 108px) 50%, #0000 99%, #000 101%) calc(100% - 54px) 50% / 100% 216px repeat-y;
+        }
+
+        // Swapped padding when image is on the right
+        @media (min-width: 1700px) {
+            padding-right: 450px;
+            padding-left: 180px;
+        }
+
+        @media (max-width: 1700px) and (min-width: 1400px) {
+            padding-right: 450px;
+            padding-left: 100px;
+        }
+
+        @media (max-width: 1400px) and (min-width: 800px) {
+            padding-right: 400px;
+            padding-left: 80px;
+        }
+    }
 }
